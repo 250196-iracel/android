@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+</head>
+<body>
+
+    <h1>Formulario de datos</h1>
+
+    <form action="recibir.php" method="POST">
+
+        Nombre:
+        <input type="text" name="nombre">
+        <br><br>
+
+        Contraseña:
+        <input type="password" name="contrasena">
+        <br><br>
+
+        Correo:
+        <input type="email" name="correo">
+        <br><br>
+
+        Edad:
+        <input type="number" name="edad">
+        <br><br>
+
+        Fecha:
+        <input type="date" name="fecha">
+        <br><br>
+
+        Género:
+        <input type="radio" name="genero" value="Masculino"> Masculino
+        <input type="radio" name="genero" value="Femenino"> Femenino
+        <br><br>
+
+        Pasatiempos:
+        <input type="checkbox" name="pasatiempos[]" value="Deporte"> Deporte
+        <input type="checkbox" name="pasatiempos[]" value="Musica"> Música
+        <br><br>
+
+        Ciudad:
+        <select name="ciudad">
+            <option value="Tuxpan">Tuxpan</option>
+            <option value="Veracruz">Veracruz</option>
+            <option value="Poza Rica">Poza Rica</option>
+        </select>
+        <br><br>
+
+        Comentarios:
+        <textarea name="comentarios"></textarea>
+        <br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>

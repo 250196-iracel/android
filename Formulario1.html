@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de archivos</title>
+</head>
+<body>
+
+    <h1>Formulario BUTTON y FILE</h1>
+
+    <form action="recibir1.php" method="POST" enctype="multipart/form-data">
+
+        Nombre:
+        <input type="text" name="nombre">
+        <br><br>
+
+        Seleccionar archivo:
+        <input type="file" name="archivo">
+        <br><br>
+
+        <input type="button" value="Presionar botón"
+        onclick="alert('Presionaste el botón')">
+
+        <br><br>
+
+        <input type="submit" value="Enviar formulario">
+
+    </form>
+</body>
+</html>
